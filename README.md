@@ -48,5 +48,5 @@ Build for production with `npm run build` and preview via `npm run preview`.
 ---
 
 <div align="center">
-  <sub>Built by <a href="https://github.com/HamzaRehman-CS">Hamza Rehman</a> · <a href="https://hamza-delta.vercel.app">Portfolio</a> · <a href="https://furia-lac.vercel.app">Live Demo</a></sub>
+  <sub>Built by <a href="https://github.com/HamzaRehman-CS">Hamza Rehman</a> · <a href="https://hamza-rehman.vercel.app">Portfolio</a> · <a href="https://furia-lac.vercel.app">Live Demo</a></sub>
 </div>
